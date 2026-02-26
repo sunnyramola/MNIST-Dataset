@@ -1,0 +1,23 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore manually saved MNIST dataset files
+mnist.npz
+*.csv
+
+# TensorFlow/Keras model weights or checkpoints
+model.h5
+*.ckpt
+
+# Environment files
+.env
+
+# VS Code settings
+.vscode/
+
+# Mac OS files
+.DS_Store
